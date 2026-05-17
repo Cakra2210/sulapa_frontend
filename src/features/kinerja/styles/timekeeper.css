@@ -1,0 +1,1102 @@
+.timekeeper-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.timekeeper-header-actions,
+.timekeeper-filter-inline,
+.timekeeper-modal-actions,
+.timekeeper-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.timekeeper-header-actions span {
+  color: #64748b;
+  font-size: 0.86rem;
+}
+
+.timekeeper-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.timekeeper-grid-top {
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+}
+
+.timekeeper-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+  padding: 1.1rem;
+}
+
+.timekeeper-current {
+  position: relative;
+  overflow: hidden;
+}
+
+.timekeeper-current::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.09), transparent 45%);
+  pointer-events: none;
+}
+
+.timekeeper-card > * {
+  position: relative;
+}
+
+.timekeeper-card-head,
+.timekeeper-section-toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.timekeeper-card h2,
+.timekeeper-section-toolbar h2 {
+  margin: 0.15rem 0 0;
+  color: #0f172a;
+  font-size: 1.15rem;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.timekeeper-timer {
+  margin: 1.25rem 0 1rem;
+  font-size: clamp(2.4rem, 8vw, 5rem);
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  color: #0f172a;
+}
+
+.timekeeper-current-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.timekeeper-current-completion {
+  margin-bottom: 1rem;
+}
+
+.timekeeper-current-meta span,
+.timekeeper-summary-card span,
+.timekeeper-list-item span,
+.timekeeper-table span {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.timekeeper-current-meta strong {
+  display: block;
+  margin-top: 0.15rem;
+  color: #0f172a;
+}
+
+.timekeeper-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.timekeeper-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.timekeeper-form label,
+.timekeeper-modal label {
+  display: grid;
+  gap: 0.35rem;
+  color: #334155;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.timekeeper-form input,
+.timekeeper-form select,
+.timekeeper-actions input,
+.timekeeper-filter-inline input,
+.timekeeper-filter-inline select,
+.timekeeper-modal input,
+.timekeeper-modal select,
+.timekeeper-modal textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0.72rem 0.8rem;
+  font: inherit;
+  background: #fff;
+  color: #0f172a;
+}
+
+.timekeeper-modal textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.timekeeper-actions input {
+  min-width: min(100%, 320px);
+}
+
+.timekeeper-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.timekeeper-badge.status-berjalan {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.timekeeper-badge.status-jeda {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.timekeeper-badge.status-selesai {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.timekeeper-badge.status-dibatalkan,
+.timekeeper-badge.status-idle,
+.timekeeper-badge.status-belum_mulai {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.timekeeper-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.timekeeper-summary-grid.compact {
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  margin-bottom: 1rem;
+}
+
+.timekeeper-summary-card {
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 0.9rem;
+}
+
+.timekeeper-summary-card strong {
+  display: block;
+  margin-top: 0.2rem;
+  color: #0f172a;
+  font-size: 1.45rem;
+}
+
+.timekeeper-list {
+  display: grid;
+  gap: 0.65rem;
+  max-height: 420px;
+  overflow: auto;
+  padding-right: 0.25rem;
+}
+
+.timekeeper-list-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 0.85rem;
+  background: #f8fafc;
+}
+
+.timekeeper-list-item strong {
+  display: block;
+  color: #0f172a;
+  margin-bottom: 0.1rem;
+}
+
+.timekeeper-list-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.timekeeper-table-wrap {
+  overflow: auto;
+}
+
+.timekeeper-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 820px;
+}
+
+.timekeeper-table th,
+.timekeeper-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.timekeeper-table th {
+  color: #475569;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.timekeeper-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.timekeeper-modal {
+  width: min(640px, 100%);
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 30px 90px rgba(15, 23, 42, 0.25);
+  padding: 1.2rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.timekeeper-modal h2 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.timekeeper-modal p {
+  margin: 0;
+  color: #64748b;
+}
+
+.button-primary,
+.button-secondary {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.72rem 1rem;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.button-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.button-secondary {
+  background: #e0ecff;
+  color: #1d4ed8;
+}
+
+.button-primary:disabled,
+.button-secondary:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+@media (max-width: 980px) {
+  .timekeeper-grid-top,
+  .timekeeper-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timekeeper-current-meta,
+  .timekeeper-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .timekeeper-card-head,
+  .timekeeper-section-toolbar,
+  .timekeeper-list-item {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .timekeeper-list-meta,
+  .timekeeper-filter-inline,
+  .timekeeper-header-actions {
+    justify-content: flex-start;
+  }
+}
+
+
+.timekeeper-form-hint {
+  display: block;
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.timekeeper-form-hint.strong {
+  color: #92400e;
+  font-weight: 700;
+}
+
+
+/* Tahap 2 - Cockpit kerja harian sederhana */
+.timekeeper-page.cockpit-workspace-page {
+  gap: 0.95rem;
+}
+
+.cockpit-workspace-page .timekeeper-grid-top {
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  align-items: start;
+}
+
+.timekeeper-daily-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  border: 1px solid #dbeafe;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #ffffff, #f8fbff);
+  padding: 0.85rem 1rem;
+}
+
+.timekeeper-daily-strip span {
+  color: #2563eb;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.timekeeper-daily-strip strong {
+  color: #0f172a;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  text-align: right;
+}
+
+.cockpit-history-card {
+  padding: 0.85rem;
+}
+
+.cockpit-collapse-button {
+  width: 100%;
+  border: 0;
+  border-radius: 16px;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: inherit;
+  font-weight: 850;
+  cursor: pointer;
+}
+
+.cockpit-collapse-button strong {
+  color: #2563eb;
+}
+
+.timekeeper-list.compact {
+  max-height: 320px;
+  margin-top: 0.75rem;
+}
+
+.cockpit-leader-mini .muted-text {
+  display: block;
+  margin-top: 0.45rem;
+  color: #64748b;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 980px) {
+  .timekeeper-daily-strip {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .timekeeper-daily-strip strong {
+    text-align: left;
+  }
+}
+
+
+/* Tahap 4 - Kartu Tugas Saya terkontrol */
+.cockpit-task-panel .timekeeper-card-head small {
+  color: #64748b;
+  font-weight: 800;
+}
+
+.cockpit-task-list {
+  display: grid;
+  gap: 0.7rem;
+  max-height: 520px;
+  overflow: auto;
+  padding-right: 0.2rem;
+}
+
+.cockpit-task-card {
+  display: grid;
+  gap: 0.65rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 0.85rem;
+  background: #ffffff;
+}
+
+.cockpit-task-card.is-current {
+  border-color: #2563eb;
+  box-shadow: 0 14px 34px rgba(37, 99, 235, 0.12);
+}
+
+.cockpit-task-card-main {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.cockpit-task-card-main strong {
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.cockpit-task-card-main span {
+  color: #64748b;
+  font-size: 0.82rem;
+}
+
+.cockpit-task-card-meta {
+  display: grid;
+  gap: 0.25rem;
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.cockpit-task-card-meta b {
+  color: #334155;
+}
+
+.cockpit-task-progress {
+  height: 0.42rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+
+.cockpit-task-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #2563eb;
+}
+
+.cockpit-task-actions {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cockpit-task-actions .button-primary,
+.cockpit-task-actions .button-secondary {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 760px) {
+  .cockpit-task-list {
+    max-height: none;
+  }
+
+  .cockpit-task-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Tahap 5 - Panel Konteks Pintar ringan */
+.cockpit-task-card.is-selected {
+  border-color: #2563eb;
+  box-shadow: 0 14px 34px rgba(37, 99, 235, 0.14);
+}
+
+.cockpit-smart-context {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.cockpit-smart-context.tone-warning {
+  border-color: #fde68a;
+  background: linear-gradient(180deg, #ffffff, #fffbeb);
+}
+
+.cockpit-smart-context.tone-info {
+  border-color: #bfdbfe;
+  background: linear-gradient(180deg, #ffffff, #eff6ff);
+}
+
+.cockpit-smart-context.tone-success {
+  border-color: #bbf7d0;
+  background: linear-gradient(180deg, #ffffff, #f0fdf4);
+}
+
+.cockpit-context-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(280px, 1.1fr);
+  gap: 0.85rem;
+}
+
+.cockpit-context-recommendation {
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+  border-radius: 18px;
+  padding: 0.9rem;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid #e2e8f0;
+}
+
+.cockpit-context-recommendation strong {
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.cockpit-context-recommendation p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.cockpit-context-recommendation .button-primary {
+  justify-self: start;
+  padding: 0.6rem 0.9rem;
+}
+
+.cockpit-context-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.cockpit-context-details div {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 0.7rem;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.cockpit-context-details dt {
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 850;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.cockpit-context-details dd {
+  margin: 0.2rem 0 0;
+  color: #0f172a;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 860px) {
+  .cockpit-context-grid,
+  .cockpit-context-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Tahap 6 - Tambah Cepat */
+.cockpit-quick-add-button {
+  white-space: nowrap;
+}
+
+.cockpit-quick-add-modal {
+  max-width: 560px;
+}
+
+.cockpit-quick-add-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.cockpit-quick-add-list button {
+  display: grid;
+  gap: 0.25rem;
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 0.85rem;
+  background: #ffffff;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.cockpit-quick-add-list button:hover:not(:disabled) {
+  border-color: #2563eb;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
+}
+
+.cockpit-quick-add-list button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.cockpit-quick-add-list strong {
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.cockpit-quick-add-list span {
+  color: #64748b;
+  font-size: 0.83rem;
+  line-height: 1.35;
+}
+
+
+/* Tahap 7 - Riwayat Hari Ini collapsible final */
+.cockpit-history-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  border-radius: 14px;
+  background: #f8fafc;
+  margin-top: 0.65rem;
+  padding: 0.65rem 0.75rem;
+  color: #475569;
+  font-size: 0.86rem;
+}
+
+.cockpit-history-preview b {
+  color: #0f172a;
+}
+
+.cockpit-history-preview small {
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.cockpit-history-list {
+  max-height: 360px;
+}
+
+.cockpit-history-note {
+  margin: 0.65rem 0 0;
+  color: #64748b;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 760px) {
+  .cockpit-history-preview {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .cockpit-history-preview small {
+    white-space: normal;
+  }
+
+  .cockpit-history-list {
+    max-height: none;
+  }
+}
+
+
+/* Tahap 8 - Monitoring tim hanya untuk pimpinan/admin */
+.cockpit-leader-mini {
+  border-color: #dbeafe;
+}
+
+.cockpit-leader-mini .muted-text {
+  line-height: 1.45;
+}
+
+/* Tahap 11 - Rekomendasi pintar yang tidak mengganggu */
+.button-ghost {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.58rem 0.8rem;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.button-ghost:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.cockpit-smart-suggestions {
+  display: grid;
+  gap: 0.65rem;
+  border-top: 1px dashed #cbd5e1;
+  padding-top: 0.85rem;
+}
+
+.cockpit-smart-suggestions-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.cockpit-smart-suggestions-head strong {
+  display: block;
+  margin-top: 0.15rem;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+.cockpit-smart-suggestions-head small {
+  color: #64748b;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.cockpit-smart-suggestion-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.cockpit-smart-suggestion {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.cockpit-smart-suggestion.tone-warning {
+  border-color: #fde68a;
+  background: rgba(255, 251, 235, 0.86);
+}
+
+.cockpit-smart-suggestion.tone-info {
+  border-color: #bfdbfe;
+  background: rgba(239, 246, 255, 0.78);
+}
+
+.cockpit-smart-suggestion.tone-success {
+  border-color: #bbf7d0;
+  background: rgba(240, 253, 244, 0.78);
+}
+
+.cockpit-smart-suggestion strong {
+  display: block;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.cockpit-smart-suggestion p {
+  margin: 0.25rem 0 0;
+  color: #475569;
+  font-size: 0.86rem;
+  line-height: 1.42;
+}
+
+.cockpit-smart-suggestion-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.cockpit-smart-suggestion-actions .button-secondary,
+.cockpit-smart-suggestion-actions .button-ghost {
+  padding: 0.52rem 0.72rem;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 760px) {
+  .cockpit-smart-suggestion {
+    grid-template-columns: 1fr;
+  }
+
+  .cockpit-smart-suggestion-actions {
+    justify-content: flex-start;
+  }
+}
+
+/* Patch - Form tugas baru pada Tambah Cepat Ruang Kerja Terpadu */
+.cockpit-quick-task-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.cockpit-quick-task-note {
+  display: block;
+  color: #64748b;
+  line-height: 1.45;
+}
+
+/* Patch - Aksi cepat Aktivitas Saat Ini pada Ruang Kerja Terpadu */
+.cockpit-current-actions {
+  margin-top: 0.9rem;
+  gap: 0.55rem;
+}
+
+.cockpit-action-button {
+  border: 0;
+  border-radius: 14px;
+  padding: 0.72rem 1rem;
+  min-height: 48px;
+  cursor: pointer;
+  font-weight: 900;
+  line-height: 1.05;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.cockpit-action-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+}
+
+.cockpit-action-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  box-shadow: none;
+}
+
+.cockpit-action-button.tone-pause {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.cockpit-action-button.tone-resume {
+  background: linear-gradient(180deg, #3b82f6 0%, #0b65d8 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18);
+}
+
+.cockpit-action-button.tone-finish {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.cockpit-action-button.tone-switch {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.cockpit-action-button.tone-add {
+  background: #f3e8ff;
+  color: #6d28d9;
+}
+
+.cockpit-switch-task-modal {
+  width: min(720px, 100%);
+}
+
+.cockpit-switch-search {
+  display: grid;
+  gap: 0.35rem;
+  color: #334155;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.cockpit-switch-task-list {
+  display: grid;
+  gap: 0.65rem;
+  max-height: min(56vh, 460px);
+  overflow: auto;
+  padding-right: 0.2rem;
+}
+
+.cockpit-switch-task-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.8rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 0.85rem;
+  background: #ffffff;
+}
+
+.cockpit-switch-task-item.is-finished {
+  background: #f8fafc;
+  opacity: 0.74;
+}
+
+.cockpit-switch-task-item strong {
+  display: block;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.cockpit-switch-task-item span {
+  display: inline-block;
+  margin-top: 0.22rem;
+  margin-right: 0.7rem;
+  color: #64748b;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.cockpit-switch-task-item .button-primary {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .cockpit-action-button {
+    flex: 1 1 calc(50% - 0.55rem);
+  }
+
+  .cockpit-switch-task-item {
+    grid-template-columns: 1fr;
+  }
+
+  .cockpit-switch-task-item .button-primary {
+    width: 100%;
+  }
+}
+
+/* Patch - ukuran teks tombol aksi Floating Activity Time Keeper dibuat lebih proporsional. */
+.cockpit-current-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0.55rem;
+}
+
+.cockpit-current-actions .cockpit-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 42px;
+  padding: 0.58rem 0.7rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.005em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cockpit-current-actions .cockpit-action-button.tone-switch,
+.cockpit-current-actions .cockpit-action-button.tone-add {
+  padding-inline: 0.52rem;
+  font-size: 0.72rem;
+  letter-spacing: -0.015em;
+}
+
+.cockpit-current-actions .cockpit-action-button__label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.cockpit-current-actions .cockpit-action-button svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 640px) {
+  .cockpit-current-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cockpit-current-actions .cockpit-action-button {
+    min-height: 40px;
+    padding: 0.56rem 0.68rem;
+    font-size: 0.75rem;
+  }
+
+  .cockpit-current-actions .cockpit-action-button.tone-switch,
+  .cockpit-current-actions .cockpit-action-button.tone-add {
+    font-size: 0.74rem;
+  }
+}
+
+/* Patch - warna timer Ruang Kerja Terpadu mengikuti Floating Activity Time Keeper. */
+.timekeeper-current.timer-tone-running::before {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.13), transparent 46%);
+}
+
+.timekeeper-current.timer-tone-paused::before {
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.15), transparent 46%);
+}
+
+.timekeeper-current.timer-tone-late::before {
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.14), transparent 46%);
+}
+
+.timekeeper-current.timer-tone-running .timekeeper-timer {
+  color: #2563eb;
+  text-shadow: 0 12px 32px rgba(37, 99, 235, 0.16);
+}
+
+.timekeeper-current.timer-tone-paused .timekeeper-timer {
+  color: #f97316;
+  text-shadow: 0 12px 32px rgba(249, 115, 22, 0.16);
+}
+
+.timekeeper-current.timer-tone-late .timekeeper-timer {
+  color: #dc2626;
+  text-shadow: 0 12px 32px rgba(220, 38, 38, 0.15);
+}
+
+.timekeeper-current .timekeeper-badge.status-berjalan {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.timekeeper-current .timekeeper-badge.status-jeda {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.timekeeper-current .timekeeper-badge.status-terlambat {
+  background: #fef2f2;
+  color: #b91c1c;
+}

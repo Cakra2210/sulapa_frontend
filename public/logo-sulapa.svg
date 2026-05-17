@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Logo SULAPA</title>
+  <desc id="desc">Emblem Sulapa Eppa dengan empat bidang proses, ceklis akuntabilitas, dokumen, aksi pegawai, monitoring, dan analitik kinerja.</desc>
+  <defs>
+    <linearGradient id="blueTop" x1="48" x2="128" y1="32" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e9de8"/>
+      <stop offset="1" stop-color="#0d62a8"/>
+    </linearGradient>
+    <linearGradient id="blueLeft" x1="36" x2="128" y1="80" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d62a8"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="orangeRight" x1="128" x2="220" y1="80" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9d35"/>
+      <stop offset="1" stop-color="#f58220"/>
+    </linearGradient>
+    <linearGradient id="greenBottom" x1="128" x2="128" y1="128" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#43a047"/>
+      <stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M128 20 L235 127 L128 234 L21 127 Z" fill="#ffffff"/>
+    <path d="M128 20 L235 127 L170 127 C158 111 144 95 128 82 Z" fill="url(#blueTop)"/>
+    <path d="M128 20 L86 126 L21 127 Z" fill="url(#blueLeft)"/>
+    <path d="M235 127 L128 234 L170 127 Z" fill="url(#orangeRight)"/>
+    <path d="M128 234 L21 127 L86 126 C99 143 113 160 128 174 C143 159 157 143 170 127 Z" fill="url(#greenBottom)"/>
+  </g>
+
+  <path d="M128 79 C150 103 166 121 181 136 C162 151 147 166 128 187 C109 166 94 151 75 136 C90 121 106 103 128 79 Z" fill="#ffffff" opacity="0.98"/>
+  <path d="M94 133 L119 157 L164 106" fill="none" stroke="#0d62a8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 52 H143"/>
+    <path d="M105 67 H151"/>
+    <path d="M105 82 H151"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="69" cy="127" r="16"/>
+    <path d="M82 140 L100 158"/>
+  </g>
+
+  <g fill="#ffffff">
+    <circle cx="179" cy="115" r="13"/>
+    <path d="M159 151 C161 134 170 125 181 125 C193 125 203 135 205 151 Z"/>
+    <path d="M199 151 H221 V161 H199 Z" opacity="0.92"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M83 194 V174"/>
+    <path d="M104 194 V158"/>
+    <path d="M125 194 V142"/>
+    <path d="M80 165 C96 154 107 160 119 146 C126 138 135 134 145 127"/>
+    <circle cx="80" cy="165" r="4" fill="#ffffff"/>
+    <circle cx="119" cy="146" r="4" fill="#ffffff"/>
+    <circle cx="145" cy="127" r="4" fill="#ffffff"/>
+  </g>
+</svg>

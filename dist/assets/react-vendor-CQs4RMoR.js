@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-S-ySWqyJ.js";import{M as t}from"./core-pages-BEMSb0gN.js";var n=e((e=>{var n=t();e.createRoot=n.createRoot,e.hydrateRoot=n.hydrateRoot}));export{n as t};

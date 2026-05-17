@@ -1,0 +1,839 @@
+:root {
+  --sulapa-btn-primary: #0b65d8;
+  --sulapa-btn-primary-hover: #0957be;
+  --sulapa-btn-primary-active: #084aa3;
+  --sulapa-btn-blue: #0b65d8;
+  --sulapa-btn-blue-hover: #0957be;
+  --sulapa-btn-teal: #07879a;
+  --sulapa-btn-teal-hover: #066f7f;
+  --sulapa-btn-green: #16a34a;
+  --sulapa-btn-green-hover: #15803d;
+  --sulapa-btn-purple: #7c3aed;
+  --sulapa-btn-purple-hover: #6d28d9;
+  --sulapa-btn-red: #ef4444;
+  --sulapa-btn-red-hover: #dc2626;
+  --sulapa-btn-orange: #f97316;
+  --sulapa-btn-orange-hover: #ea580c;
+  --sulapa-btn-navy: #123a72;
+  --sulapa-btn-navy-hover: #0b2f5d;
+  --sulapa-btn-gray: #64748b;
+  --sulapa-btn-gray-hover: #475569;
+  --sulapa-btn-disabled-bg: #e2e8f0;
+  --sulapa-btn-disabled-text: #94a3b8;
+  --sulapa-btn-border: #cbd5e1;
+  --sulapa-btn-focus: rgba(37, 99, 235, 0.24);
+  --sulapa-btn-shadow: 0 10px 20px rgba(15, 23, 42, 0.14);
+  --sulapa-btn-shadow-hover: 0 14px 26px rgba(15, 23, 42, 0.18);
+}
+
+.sulapa-button,
+:where(
+  .button,
+  .button-primary,
+  .button-secondary,
+  .button-danger,
+  .button-ghost,
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger,
+  .login-submit,
+  .profile-form-button,
+  .employee-profile-action,
+  .attendance-toggle-button,
+  .attendance-table-action,
+  .competency-soft-button,
+  .competency-input-button,
+  .competency-history-button,
+  .competency-edit-button,
+  .employee-condition-button,
+  .employee-condition-link,
+  .evaluation-input-button,
+  .evaluation-history-button,
+  .system-filter-reset,
+  .system-filter-apply,
+  .system-action-export,
+  .system-action-print,
+  .kinerja-action-reset,
+  .kinerja-action-apply,
+  .kinerja-lux-button,
+  .global-timekeeper-primary,
+  .global-timekeeper-secondary,
+  .global-timekeeper-success,
+  .global-timekeeper-danger,
+  .global-timekeeper-neutral,
+  .global-timekeeper-add,
+  .modal-close,
+  .app-modal-close,
+  .toast-close,
+  .mobile-menu-button,
+  .sidebar-close-button,
+  .action-dropdown-trigger
+) {
+  appearance: none;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.005em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  vertical-align: middle;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    opacity 150ms ease,
+    filter 150ms ease;
+}
+
+.sulapa-button svg,
+.sulapa-button-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sulapa-button-full {
+  width: 100%;
+}
+
+.sulapa-button-size-sm,
+:where(.table .button-primary, .table .button-secondary, .table .button-danger, .table .button-ghost, .table .action-dropdown-trigger, .action-buttons .button-primary, .action-buttons .button-secondary, .action-buttons .button-danger, .action-buttons .button-ghost) {
+  min-height: 34px;
+  border-radius: 10px;
+  padding: 7px 12px;
+  font-size: 0.78rem;
+}
+
+.sulapa-button-size-md {
+  min-height: 40px;
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-size: 0.88rem;
+}
+
+.sulapa-button-size-lg {
+  min-height: 48px;
+  border-radius: 14px;
+  padding: 12px 22px;
+  font-size: 1rem;
+}
+
+.sulapa-button-size-icon {
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0;
+  border-radius: 12px;
+}
+
+.sulapa-button-primary,
+:where(.button-primary, .btn-primary, .login-submit, .profile-form-button.primary, .employee-profile-action.primary, .system-filter-apply, .kinerja-action-apply, .attendance-toggle-button, .competency-input-button, .evaluation-input-button, .global-timekeeper-primary, .global-timekeeper-add) {
+  border-color: rgba(11, 101, 216, 0.22);
+  background: linear-gradient(180deg, #1379ef 0%, var(--sulapa-btn-primary) 100%);
+  color: #ffffff;
+  box-shadow: var(--sulapa-btn-shadow);
+}
+
+.sulapa-button-primary:hover:not(:disabled),
+:where(.button-primary, .btn-primary, .login-submit, .profile-form-button.primary, .employee-profile-action.primary, .system-filter-apply, .kinerja-action-apply, .attendance-toggle-button, .competency-input-button, .evaluation-input-button, .global-timekeeper-primary, .global-timekeeper-add):hover:not(:disabled) {
+  border-color: rgba(9, 87, 190, 0.36);
+  background: linear-gradient(180deg, #0e6fde 0%, var(--sulapa-btn-primary-hover) 100%);
+  box-shadow: var(--sulapa-btn-shadow-hover);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-primary:active:not(:disabled),
+:where(.button-primary, .btn-primary, .login-submit, .profile-form-button.primary, .employee-profile-action.primary, .system-filter-apply, .kinerja-action-apply, .attendance-toggle-button, .competency-input-button, .evaluation-input-button, .global-timekeeper-primary, .global-timekeeper-add):active:not(:disabled) {
+  background: var(--sulapa-btn-primary-active);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+  transform: translateY(0);
+}
+
+.sulapa-button-secondary,
+.sulapa-button-outline,
+:where(.button-secondary, .btn-secondary, .profile-form-button.ghost, .employee-profile-action.secondary, .attendance-table-action, .competency-soft-button, .competency-history-button, .employee-condition-button, .employee-condition-link, .evaluation-history-button, .global-timekeeper-secondary) {
+  border-color: var(--sulapa-btn-border);
+  background: #ffffff;
+  color: #1e3a5f;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.07);
+}
+
+.sulapa-button-secondary:hover:not(:disabled),
+.sulapa-button-outline:hover:not(:disabled),
+:where(.button-secondary, .btn-secondary, .profile-form-button.ghost, .employee-profile-action.secondary, .attendance-table-action, .competency-soft-button, .competency-history-button, .employee-condition-button, .employee-condition-link, .evaluation-history-button, .global-timekeeper-secondary):hover:not(:disabled) {
+  border-color: rgba(11, 101, 216, 0.38);
+  background: #eef6ff;
+  color: var(--sulapa-btn-primary-hover);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.10);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-ghost,
+:where(.button-ghost) {
+  border-color: transparent;
+  background: transparent;
+  color: #1e3a5f;
+  box-shadow: none;
+}
+
+.sulapa-button-ghost:hover:not(:disabled),
+:where(.button-ghost):hover:not(:disabled) {
+  background: #f1f5f9;
+  color: var(--sulapa-btn-primary-hover);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-success,
+:where(.system-action-export, .employee-export-action, .global-timekeeper-success) {
+  border-color: rgba(22, 163, 74, 0.22);
+  background: linear-gradient(180deg, #22c55e 0%, var(--sulapa-btn-green) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(22, 163, 74, 0.18);
+}
+
+.sulapa-button-success:hover:not(:disabled),
+:where(.system-action-export, .employee-export-action, .global-timekeeper-success):hover:not(:disabled) {
+  background: linear-gradient(180deg, #1db954 0%, var(--sulapa-btn-green-hover) 100%);
+  box-shadow: 0 14px 26px rgba(22, 163, 74, 0.22);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-warning,
+:where(.employee-filter-reset, .system-filter-reset, .kinerja-action-reset) {
+  border-color: rgba(249, 115, 22, 0.22);
+  background: linear-gradient(180deg, #fb923c 0%, var(--sulapa-btn-orange) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(249, 115, 22, 0.16);
+}
+
+.sulapa-button-warning:hover:not(:disabled),
+:where(.employee-filter-reset, .system-filter-reset, .kinerja-action-reset):hover:not(:disabled) {
+  background: linear-gradient(180deg, #f97316 0%, var(--sulapa-btn-orange-hover) 100%);
+  box-shadow: 0 14px 26px rgba(249, 115, 22, 0.22);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-danger,
+:where(.button-danger, .btn-danger, .global-timekeeper-danger) {
+  border-color: rgba(239, 68, 68, 0.22);
+  background: linear-gradient(180deg, #ff5b5b 0%, var(--sulapa-btn-red) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(239, 68, 68, 0.18);
+}
+
+.sulapa-button-danger:hover:not(:disabled),
+:where(.button-danger, .btn-danger, .global-timekeeper-danger):hover:not(:disabled) {
+  background: linear-gradient(180deg, #ef4444 0%, var(--sulapa-btn-red-hover) 100%);
+  box-shadow: 0 14px 26px rgba(239, 68, 68, 0.23);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-info,
+:where(.action-dropdown-trigger) {
+  border-color: rgba(7, 135, 154, 0.22);
+  background: linear-gradient(180deg, #0ea5b7 0%, var(--sulapa-btn-teal) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(7, 135, 154, 0.18);
+}
+
+.sulapa-button-info:hover:not(:disabled),
+:where(.action-dropdown-trigger):hover:not(:disabled),
+.action-dropdown.is-open .action-dropdown-trigger {
+  background: linear-gradient(180deg, #0b95a6 0%, var(--sulapa-btn-teal-hover) 100%);
+  box-shadow: 0 14px 26px rgba(7, 135, 154, 0.24);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-monitoring,
+:where(.system-action-print, .employee-print-action) {
+  border-color: rgba(18, 58, 114, 0.24);
+  background: linear-gradient(180deg, #16427f 0%, var(--sulapa-btn-navy) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(18, 58, 114, 0.18);
+}
+
+.sulapa-button-monitoring:hover:not(:disabled),
+:where(.system-action-print, .employee-print-action):hover:not(:disabled) {
+  background: linear-gradient(180deg, #123a72 0%, var(--sulapa-btn-navy-hover) 100%);
+  box-shadow: 0 14px 26px rgba(18, 58, 114, 0.24);
+  transform: translateY(-1px);
+}
+
+:where(.competency-edit-button) {
+  border-color: rgba(124, 58, 237, 0.24);
+  background: linear-gradient(180deg, #8b5cf6 0%, var(--sulapa-btn-purple) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(124, 58, 237, 0.18);
+}
+
+:where(.competency-edit-button):hover:not(:disabled) {
+  background: linear-gradient(180deg, #7c3aed 0%, var(--sulapa-btn-purple-hover) 100%);
+  box-shadow: 0 14px 26px rgba(124, 58, 237, 0.23);
+  transform: translateY(-1px);
+}
+
+.sulapa-button-neutral,
+:where(.global-timekeeper-neutral) {
+  border-color: rgba(100, 116, 139, 0.24);
+  background: linear-gradient(180deg, #7b8799 0%, var(--sulapa-btn-gray) 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(100, 116, 139, 0.16);
+}
+
+.sulapa-button-neutral:hover:not(:disabled),
+:where(.global-timekeeper-neutral):hover:not(:disabled) {
+  background: linear-gradient(180deg, #64748b 0%, var(--sulapa-btn-gray-hover) 100%);
+  box-shadow: 0 14px 26px rgba(100, 116, 139, 0.22);
+  transform: translateY(-1px);
+}
+
+.sulapa-button:focus-visible,
+:where(
+  .button,
+  .button-primary,
+  .button-secondary,
+  .button-danger,
+  .button-ghost,
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger,
+  .login-submit,
+  .profile-form-button,
+  .employee-profile-action,
+  .attendance-toggle-button,
+  .attendance-table-action,
+  .competency-soft-button,
+  .competency-input-button,
+  .competency-history-button,
+  .competency-edit-button,
+  .employee-condition-button,
+  .employee-condition-link,
+  .evaluation-input-button,
+  .evaluation-history-button,
+  .system-filter-reset,
+  .system-filter-apply,
+  .system-action-export,
+  .system-action-print,
+  .kinerja-action-reset,
+  .kinerja-action-apply,
+  .kinerja-lux-button,
+  .global-timekeeper-primary,
+  .global-timekeeper-secondary,
+  .global-timekeeper-success,
+  .global-timekeeper-danger,
+  .global-timekeeper-neutral,
+  .global-timekeeper-add,
+  .modal-close,
+  .app-modal-close,
+  .toast-close,
+  .mobile-menu-button,
+  .sidebar-close-button,
+  .action-dropdown-trigger
+):focus-visible {
+  outline: 3px solid var(--sulapa-btn-focus);
+  outline-offset: 2px;
+}
+
+.sulapa-button:disabled,
+:where(
+  .button,
+  .button-primary,
+  .button-secondary,
+  .button-danger,
+  .button-ghost,
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger,
+  .login-submit,
+  .profile-form-button,
+  .employee-profile-action,
+  .attendance-toggle-button,
+  .attendance-table-action,
+  .competency-soft-button,
+  .competency-input-button,
+  .competency-history-button,
+  .competency-edit-button,
+  .employee-condition-button,
+  .employee-condition-link,
+  .evaluation-input-button,
+  .evaluation-history-button,
+  .system-filter-reset,
+  .system-filter-apply,
+  .system-action-export,
+  .system-action-print,
+  .kinerja-action-reset,
+  .kinerja-action-apply,
+  .kinerja-lux-button,
+  .global-timekeeper-primary,
+  .global-timekeeper-secondary,
+  .global-timekeeper-success,
+  .global-timekeeper-danger,
+  .global-timekeeper-neutral,
+  .global-timekeeper-add,
+  .modal-close,
+  .app-modal-close,
+  .toast-close,
+  .mobile-menu-button,
+  .sidebar-close-button,
+  .action-dropdown-trigger
+):disabled,
+.sulapa-button[aria-disabled="true"],
+:where(.button-primary, .button-secondary, .button-danger, .button-ghost)[aria-disabled="true"] {
+  border-color: #d5dce7;
+  background: var(--sulapa-btn-disabled-bg);
+  color: var(--sulapa-btn-disabled-text);
+  cursor: not-allowed;
+  opacity: 1;
+  box-shadow: none;
+  filter: grayscale(0.12);
+  transform: none;
+}
+
+.sulapa-button.is-loading .sulapa-button-icon {
+  animation: sulapa-button-spin 900ms linear infinite;
+}
+
+@keyframes sulapa-button-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Reusable icon hints for existing class-based buttons. */
+:where(.system-filter-reset, .employee-filter-reset, .kinerja-action-reset)::before { content: "×"; font-size: 1rem; line-height: 1; }
+:where(.system-filter-apply, .employee-filter-apply, .kinerja-action-apply)::before { content: "▾"; transform: rotate(-90deg); font-size: 0.95rem; line-height: 1; }
+:where(.system-action-export, .employee-export-action)::before { content: "↓"; font-size: 1rem; line-height: 1; }
+:where(.system-action-print, .employee-print-action)::before { content: "▥"; font-size: 0.95rem; line-height: 1; }
+
+/* Keep close and icon-only controls compact. */
+:where(.modal-close, .app-modal-close, .toast-close, .mobile-menu-button, .sidebar-close-button) {
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0;
+  border-radius: 12px;
+  border-color: rgba(148, 163, 184, 0.24);
+  background: #f8fafc;
+  color: #475569;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+}
+
+:where(.modal-close, .app-modal-close, .toast-close, .mobile-menu-button, .sidebar-close-button):hover:not(:disabled) {
+  border-color: rgba(239, 68, 68, 0.25);
+  background: #fff1f2;
+  color: var(--sulapa-btn-red-hover);
+  transform: translateY(-1px);
+}
+
+.action-buttons,
+.modal-actions,
+.modal-actions-inline,
+.form-actions,
+.profile-form-actions,
+.employee-profile-actions,
+.kinerja-inline-actions,
+.competency-action-buttons,
+.employee-filter-actions,
+.system-filter-actions {
+  align-items: center;
+  gap: 10px;
+}
+
+.table .action-buttons,
+.table .kinerja-inline-actions {
+  justify-content: center;
+  gap: 8px;
+}
+
+.action-dropdown-trigger {
+  min-width: 92px;
+  padding: 8px 12px 8px 14px;
+}
+
+.action-dropdown-chevron {
+  display: inline-grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.20);
+  color: #ffffff;
+  font-size: 0.78rem;
+  line-height: 1;
+}
+
+.action-dropdown-item {
+  border-radius: 12px;
+}
+
+.action-dropdown-item.tone-primary .action-dropdown-icon,
+.action-dropdown-item.tone-default .action-dropdown-icon {
+  background: #eaf4ff;
+  color: var(--sulapa-btn-primary);
+}
+
+.action-dropdown-item.tone-success .action-dropdown-icon {
+  background: #dcfce7;
+  color: var(--sulapa-btn-green-hover);
+}
+
+.action-dropdown-item.action-edit .action-dropdown-icon {
+  background: #ede9fe;
+  color: var(--sulapa-btn-purple);
+}
+
+.action-dropdown-item.action-edit:hover:not(:disabled) {
+  background: #f3efff;
+  color: var(--sulapa-btn-purple-hover);
+}
+
+.action-dropdown-item.action-detail .action-dropdown-icon {
+  background: #ccfbf1;
+  color: var(--sulapa-btn-teal-hover);
+}
+
+.action-dropdown-item.action-monitoring .action-dropdown-icon {
+  background: #dbeafe;
+  color: var(--sulapa-btn-navy);
+}
+
+.action-dropdown-item.action-download .action-dropdown-icon,
+.action-dropdown-item.action-approve .action-dropdown-icon {
+  background: #dcfce7;
+  color: var(--sulapa-btn-green-hover);
+}
+
+.action-dropdown-item.action-send .action-dropdown-icon {
+  background: #dbeafe;
+  color: var(--sulapa-btn-primary);
+}
+
+.action-dropdown-item.tone-danger,
+.action-dropdown-item.tone-danger .action-dropdown-icon {
+  color: var(--sulapa-btn-red-hover);
+}
+
+.action-dropdown-item.tone-danger .action-dropdown-icon {
+  background: #fee2e2;
+}
+
+@media (max-width: 640px) {
+  .sulapa-button:not(.sulapa-button-size-icon):not(.modal-close):not(.app-modal-close):not(.toast-close):not(.mobile-menu-button):not(.sidebar-close-button),
+  :where(.button, .button-primary, .button-secondary, .button-danger, .button-ghost, .btn, .btn-primary, .btn-secondary, .btn-danger) {
+    width: 100%;
+  }
+
+  .action-buttons,
+  .modal-actions,
+  .modal-actions-inline,
+  .form-actions,
+  .profile-form-actions,
+  .employee-profile-actions {
+    width: 100%;
+    align-items: stretch;
+  }
+}
+
+/* Final app-level override. Feature CSS files can load after global CSS, so this block keeps the button system consistent inside the application shell. */
+body .app-shell :where(
+  .button,
+  .button-primary,
+  .button-secondary,
+  .button-danger,
+  .button-ghost,
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger,
+  .login-submit,
+  .profile-form-button,
+  .employee-profile-action,
+  .attendance-toggle-button,
+  .attendance-table-action,
+  .competency-soft-button,
+  .competency-input-button,
+  .competency-history-button,
+  .competency-edit-button,
+  .employee-condition-button,
+  .employee-condition-link,
+  .evaluation-input-button,
+  .evaluation-history-button,
+  .system-filter-reset,
+  .system-filter-apply,
+  .system-action-export,
+  .system-action-print,
+  .kinerja-action-reset,
+  .kinerja-action-apply,
+  .kinerja-lux-button,
+  .global-timekeeper-primary,
+  .global-timekeeper-secondary,
+  .global-timekeeper-success,
+  .global-timekeeper-danger,
+  .global-timekeeper-neutral,
+  .global-timekeeper-add,
+  .performance-primary-button,
+  .performance-secondary-button,
+  .performance-ghost-button,
+  .performance-icon-button,
+  .performance-toolbar-button,
+  .activity-report-action-button,
+  .cockpit-action-button,
+  .cockpit-quick-add-button,
+  .button-secondary-muted,
+  .dynamic-recap-count-button,
+  .action-dropdown-trigger
+) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  border-radius: 12px !important;
+  padding: 9px 16px !important;
+  font-size: 0.88rem !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0.005em !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease, border-color 150ms ease, color 150ms ease, opacity 150ms ease, filter 150ms ease !important;
+}
+
+body .app-shell :where(.button-primary, .btn-primary, .login-submit, .profile-form-button.primary, .employee-profile-action.primary, .system-filter-apply, .kinerja-action-apply, .attendance-toggle-button, .competency-input-button, .evaluation-input-button, .global-timekeeper-primary, .global-timekeeper-add, .performance-primary-button, .cockpit-quick-add-button, .activity-report-action-apply) {
+  border-color: rgba(11, 101, 216, 0.22) !important;
+  background: linear-gradient(180deg, #1379ef 0%, var(--sulapa-btn-primary) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: var(--sulapa-btn-shadow) !important;
+}
+
+body .app-shell :where(.button-primary, .btn-primary, .login-submit, .profile-form-button.primary, .employee-profile-action.primary, .system-filter-apply, .kinerja-action-apply, .attendance-toggle-button, .competency-input-button, .evaluation-input-button, .global-timekeeper-primary, .global-timekeeper-add, .performance-primary-button, .cockpit-quick-add-button, .activity-report-action-apply):hover:not(:disabled) {
+  background: linear-gradient(180deg, #0e6fde 0%, var(--sulapa-btn-primary-hover) 100%) !important;
+  box-shadow: var(--sulapa-btn-shadow-hover) !important;
+  transform: translateY(-1px) !important;
+}
+
+body .app-shell :where(.button-secondary, .btn-secondary, .profile-form-button.ghost, .employee-profile-action.secondary, .attendance-table-action, .competency-soft-button, .competency-history-button, .employee-condition-button, .employee-condition-link, .evaluation-history-button, .performance-secondary-button, .performance-ghost-button, .performance-toolbar-button, .button-secondary-muted) {
+  border-color: var(--sulapa-btn-border) !important;
+  background: #ffffff !important;
+  color: #1e3a5f !important;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.07) !important;
+}
+
+body .app-shell :where(.button-secondary, .btn-secondary, .profile-form-button.ghost, .employee-profile-action.secondary, .attendance-table-action, .competency-soft-button, .competency-history-button, .employee-condition-button, .employee-condition-link, .evaluation-history-button, .performance-secondary-button, .performance-ghost-button, .performance-toolbar-button, .button-secondary-muted):hover:not(:disabled) {
+  border-color: rgba(11, 101, 216, 0.38) !important;
+  background: #eef6ff !important;
+  color: var(--sulapa-btn-primary-hover) !important;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.10) !important;
+  transform: translateY(-1px) !important;
+}
+
+body .app-shell :where(.button-ghost) {
+  border-color: transparent !important;
+  background: transparent !important;
+  color: #1e3a5f !important;
+  box-shadow: none !important;
+}
+
+body .app-shell :where(.button-danger, .btn-danger, .global-timekeeper-danger, .activity-report-action-delete) {
+  border-color: rgba(239, 68, 68, 0.22) !important;
+  background: linear-gradient(180deg, #ff5b5b 0%, var(--sulapa-btn-red) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(239, 68, 68, 0.18) !important;
+}
+
+body .app-shell :where(.button-danger, .btn-danger, .global-timekeeper-danger, .activity-report-action-delete):hover:not(:disabled) {
+  background: linear-gradient(180deg, #ef4444 0%, var(--sulapa-btn-red-hover) 100%) !important;
+  box-shadow: 0 14px 26px rgba(239, 68, 68, 0.23) !important;
+  transform: translateY(-1px) !important;
+}
+
+body .app-shell :where(.system-action-export, .employee-export-action, .global-timekeeper-success, .activity-report-action-excel, .cockpit-action-button.tone-finish) {
+  border-color: rgba(22, 163, 74, 0.22) !important;
+  background: linear-gradient(180deg, #22c55e 0%, var(--sulapa-btn-green) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(22, 163, 74, 0.18) !important;
+}
+
+body .app-shell :where(.cockpit-action-button.tone-resume) {
+  border-color: rgba(29, 78, 216, 0.24) !important;
+  background: linear-gradient(180deg, #3b82f6 0%, var(--sulapa-btn-blue) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18) !important;
+}
+
+body .app-shell :where(.cockpit-action-button.tone-resume):hover:not(:disabled) {
+  background: linear-gradient(180deg, #2563eb 0%, var(--sulapa-btn-blue-hover) 100%) !important;
+  box-shadow: 0 14px 26px rgba(37, 99, 235, 0.24) !important;
+}
+
+body .app-shell :where(.cockpit-action-button.tone-resume):active:not(:disabled) {
+  background: linear-gradient(180deg, #1d4ed8 0%, #084aa3 100%) !important;
+  transform: translateY(0) !important;
+}
+
+body .app-shell :where(.employee-filter-reset, .system-filter-reset, .kinerja-action-reset, .cockpit-action-button.tone-pause) {
+  border-color: rgba(249, 115, 22, 0.22) !important;
+  background: linear-gradient(180deg, #fb923c 0%, var(--sulapa-btn-orange) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(249, 115, 22, 0.16) !important;
+}
+
+body .app-shell :where(.competency-edit-button, .activity-report-action-recap, .cockpit-action-button.tone-add) {
+  border-color: rgba(124, 58, 237, 0.24) !important;
+  background: linear-gradient(180deg, #8b5cf6 0%, var(--sulapa-btn-purple) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(124, 58, 237, 0.18) !important;
+}
+
+body .app-shell :where(.action-dropdown-trigger, .activity-report-action-detail) {
+  border-color: rgba(7, 135, 154, 0.22) !important;
+  background: linear-gradient(180deg, #0ea5b7 0%, var(--sulapa-btn-teal) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(7, 135, 154, 0.18) !important;
+}
+
+body .app-shell :where(.system-action-print, .employee-print-action, .activity-report-action-recap, .cockpit-action-button.tone-switch) {
+  border-color: rgba(18, 58, 114, 0.24) !important;
+  background: linear-gradient(180deg, #16427f 0%, var(--sulapa-btn-navy) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(18, 58, 114, 0.18) !important;
+}
+
+body .app-shell :where(.global-timekeeper-neutral) {
+  border-color: rgba(100, 116, 139, 0.24) !important;
+  background: linear-gradient(180deg, #7b8799 0%, var(--sulapa-btn-gray) 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 20px rgba(100, 116, 139, 0.16) !important;
+}
+
+body .app-shell :where(.table .button-primary, .table .button-secondary, .table .button-danger, .table .button-ghost, .table .action-dropdown-trigger, .action-buttons .button-primary, .action-buttons .button-secondary, .action-buttons .button-danger, .action-buttons .button-ghost, .btn-sm) {
+  min-height: 34px !important;
+  border-radius: 10px !important;
+  padding: 7px 12px !important;
+  font-size: 0.78rem !important;
+}
+
+body .app-shell :where(.performance-icon-button) {
+  width: 40px !important;
+  min-width: 40px !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  padding: 0 !important;
+  border-color: rgba(124, 58, 237, 0.20) !important;
+  background: #f3efff !important;
+  color: var(--sulapa-btn-purple) !important;
+}
+
+body .app-shell :where(.dynamic-recap-count-button) {
+  border-color: rgba(7, 135, 154, 0.22) !important;
+  background: #ecfeff !important;
+  color: var(--sulapa-btn-teal-hover) !important;
+  box-shadow: 0 6px 14px rgba(7, 135, 154, 0.09) !important;
+}
+
+body .app-shell :where(.button, .button-primary, .button-secondary, .button-danger, .button-ghost, .btn, .btn-primary, .btn-secondary, .btn-danger, .login-submit, .profile-form-button, .employee-profile-action, .attendance-toggle-button, .attendance-table-action, .competency-soft-button, .competency-input-button, .competency-history-button, .competency-edit-button, .employee-condition-button, .employee-condition-link, .evaluation-input-button, .evaluation-history-button, .system-filter-reset, .system-filter-apply, .system-action-export, .system-action-print, .kinerja-action-reset, .kinerja-action-apply, .kinerja-lux-button, .global-timekeeper-primary, .global-timekeeper-secondary, .global-timekeeper-success, .global-timekeeper-danger, .global-timekeeper-neutral, .global-timekeeper-add, .performance-primary-button, .performance-secondary-button, .performance-ghost-button, .performance-icon-button, .performance-toolbar-button, .activity-report-action-button, .cockpit-action-button, .cockpit-quick-add-button, .button-secondary-muted, .dynamic-recap-count-button, .action-dropdown-trigger):focus-visible {
+  outline: 3px solid var(--sulapa-btn-focus) !important;
+  outline-offset: 2px !important;
+}
+
+body .app-shell :where(.button, .button-primary, .button-secondary, .button-danger, .button-ghost, .btn, .btn-primary, .btn-secondary, .btn-danger, .login-submit, .profile-form-button, .employee-profile-action, .attendance-toggle-button, .attendance-table-action, .competency-soft-button, .competency-input-button, .competency-history-button, .competency-edit-button, .employee-condition-button, .employee-condition-link, .evaluation-input-button, .evaluation-history-button, .system-filter-reset, .system-filter-apply, .system-action-export, .system-action-print, .kinerja-action-reset, .kinerja-action-apply, .kinerja-lux-button, .global-timekeeper-primary, .global-timekeeper-secondary, .global-timekeeper-success, .global-timekeeper-danger, .global-timekeeper-neutral, .global-timekeeper-add, .performance-primary-button, .performance-secondary-button, .performance-ghost-button, .performance-icon-button, .performance-toolbar-button, .activity-report-action-button, .cockpit-action-button, .cockpit-quick-add-button, .button-secondary-muted, .dynamic-recap-count-button, .action-dropdown-trigger):disabled {
+  border-color: #d5dce7 !important;
+  background: var(--sulapa-btn-disabled-bg) !important;
+  color: var(--sulapa-btn-disabled-text) !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+  box-shadow: none !important;
+  filter: grayscale(0.12) !important;
+  transform: none !important;
+}
+
+body .app-shell :where(.system-action-export, .employee-export-action, .global-timekeeper-success, .activity-report-action-excel, .cockpit-action-button.tone-resume, .cockpit-action-button.tone-finish, .employee-filter-reset, .system-filter-reset, .kinerja-action-reset, .cockpit-action-button.tone-pause, .competency-edit-button, .activity-report-action-recap, .cockpit-action-button.tone-add, .action-dropdown-trigger, .activity-report-action-detail, .system-action-print, .employee-print-action, .cockpit-action-button.tone-switch, .global-timekeeper-neutral, .performance-icon-button, .dynamic-recap-count-button):hover:not(:disabled) {
+  transform: translateY(-1px) !important;
+  box-shadow: var(--sulapa-btn-shadow-hover) !important;
+  filter: saturate(1.03) !important;
+}
+
+
+/* Patch v3 - Ukuran teks tombol Floating Activity Time Keeper dibuat lebih proporsional.
+   Fokus: Jeda, Selesai, Pindah Tugas, dan + Tugas Baru tetap terbaca penuh tanpa terlihat terlalu besar. */
+body .app-shell :where(.cockpit-current-actions, .global-timekeeper-main-actions) {
+  gap: 8px !important;
+}
+
+body .app-shell .cockpit-current-actions .cockpit-action-button,
+body .app-shell .global-timekeeper-minimal .global-timekeeper-main-actions :where(
+  .global-timekeeper-primary,
+  .global-timekeeper-secondary,
+  .global-timekeeper-success,
+  .global-timekeeper-neutral,
+  .global-timekeeper-add
+) {
+  min-height: 38px !important;
+  border-radius: 12px !important;
+  padding: 8px 10px !important;
+  font-size: 0.76rem !important;
+  font-weight: 800 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.005em !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+body .app-shell .cockpit-current-actions .cockpit-action-button.tone-switch,
+body .app-shell .cockpit-current-actions .cockpit-action-button.tone-add,
+body .app-shell .global-timekeeper-minimal .global-timekeeper-main-actions :where(.global-timekeeper-neutral, .global-timekeeper-add) {
+  padding-inline: 8px !important;
+  font-size: 0.72rem !important;
+  letter-spacing: -0.015em !important;
+}
+
+body .app-shell .cockpit-current-actions .cockpit-action-button__label {
+  max-width: 100% !important;
+  white-space: nowrap !important;
+}
+
+body .app-shell .cockpit-current-actions .cockpit-action-button svg,
+body .app-shell .global-timekeeper-minimal .global-timekeeper-main-actions button svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+@media (max-width: 420px) {
+  body .app-shell .cockpit-current-actions .cockpit-action-button,
+  body .app-shell .global-timekeeper-minimal .global-timekeeper-main-actions :where(
+    .global-timekeeper-primary,
+    .global-timekeeper-secondary,
+    .global-timekeeper-success,
+    .global-timekeeper-neutral,
+    .global-timekeeper-add
+  ) {
+    min-height: 36px !important;
+    padding: 7px 8px !important;
+    font-size: 0.72rem !important;
+    border-radius: 11px !important;
+  }
+}

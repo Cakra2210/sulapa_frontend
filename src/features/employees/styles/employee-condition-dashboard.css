@@ -1,0 +1,502 @@
+.employee-condition-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  color: #0f172a;
+}
+
+.employee-condition-hero,
+.employee-condition-panel,
+.employee-condition-filter {
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+}
+
+.employee-condition-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.35rem;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 55%, #eff6ff 100%);
+}
+
+.employee-condition-hero h1,
+.employee-condition-panel h2,
+.employee-condition-modal h2 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.employee-condition-hero p,
+.employee-condition-panel p {
+  margin: 0.35rem 0 0;
+  color: #64748b;
+  line-height: 1.55;
+}
+
+.employee-condition-eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+.employee-condition-date {
+  min-width: 220px;
+  padding: 0.85rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  text-align: right;
+}
+
+.employee-condition-date span,
+.employee-condition-detail-grid span,
+.employee-condition-summary-card span {
+  display: block;
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.employee-condition-date strong {
+  display: block;
+  margin-top: 0.25rem;
+  color: #0f172a;
+}
+
+.employee-condition-filter {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  padding: 1rem;
+}
+
+.employee-condition-filter label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #475569;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.employee-condition-filter input,
+.employee-condition-filter select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0.7rem 0.75rem;
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+}
+
+.employee-condition-filter-wide {
+  grid-column: span 2;
+}
+
+.employee-condition-actions {
+  display: flex;
+  gap: 0.55rem;
+  align-items: end;
+  justify-content: flex-end;
+}
+
+.employee-condition-button {
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  background: #ffffff;
+  color: #0f172a;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.employee-condition-button:hover {
+  transform: translateY(-1px);
+  border-color: #94a3b8;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+}
+
+.employee-condition-button.primary {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.employee-condition-button.small {
+  padding: 0.45rem 0.75rem;
+  font-size: 0.78rem;
+}
+
+.employee-condition-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.employee-condition-summary-card {
+  min-height: 98px;
+  padding: 0.85rem;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+}
+
+.employee-condition-summary-card strong {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 1.65rem;
+  color: #0f172a;
+}
+
+.employee-condition-summary-card.primary { border-color: #bfdbfe; background: #eff6ff; }
+.employee-condition-summary-card.warning { border-color: #fed7aa; background: #fff7ed; }
+.employee-condition-summary-card.success { border-color: #bbf7d0; background: #f0fdf4; }
+.employee-condition-summary-card.danger { border-color: #fecaca; background: #fef2f2; }
+.employee-condition-summary-card.purple { border-color: #e9d5ff; background: #faf5ff; }
+.employee-condition-summary-card.muted { border-color: #e2e8f0; background: #f8fafc; }
+
+.employee-condition-grid-two {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.6fr);
+  gap: 1rem;
+}
+
+.employee-condition-panel {
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.employee-condition-panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 0.85rem;
+}
+
+.employee-condition-refresh {
+  white-space: nowrap;
+  border-radius: 999px;
+  background: #f8fafc;
+  color: #64748b;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.employee-condition-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+}
+
+.employee-condition-table-wrap.compact {
+  max-height: 360px;
+}
+
+.employee-condition-table {
+  width: 100%;
+  min-width: 920px;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.employee-condition-main-table {
+  min-width: 1500px;
+}
+
+.employee-condition-table th,
+.employee-condition-table td {
+  padding: 0.75rem 0.8rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.84rem;
+}
+
+.employee-condition-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.employee-condition-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.employee-condition-table tbody tr.is-overdue {
+  background: #fff1f2;
+}
+
+.employee-condition-activity-cell {
+  max-width: 300px;
+  line-height: 1.45;
+}
+
+.employee-condition-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.employee-condition-badge.primary,
+.employee-condition-duration.primary { color: #2563eb; background: #eff6ff; }
+.employee-condition-badge.warning,
+.employee-condition-duration.warning { color: #c2410c; background: #fff7ed; }
+.employee-condition-badge.success,
+.employee-condition-duration.success { color: #15803d; background: #f0fdf4; }
+.employee-condition-badge.danger,
+.employee-condition-duration.danger { color: #dc2626; background: #fef2f2; }
+.employee-condition-badge.purple,
+.employee-condition-duration.purple { color: #7e22ce; background: #faf5ff; }
+.employee-condition-badge.muted,
+.employee-condition-duration.muted { color: #475569; background: #f1f5f9; }
+
+.employee-condition-duration {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 0.3rem 0.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.employee-condition-link {
+  border: 0;
+  background: transparent;
+  color: #2563eb;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+
+.employee-condition-attention-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.employee-condition-attention-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 0.8rem;
+  background: #ffffff;
+}
+
+.employee-condition-attention-item strong,
+.employee-condition-attention-item span,
+.employee-condition-attention-item small {
+  display: block;
+}
+
+.employee-condition-attention-item span {
+  margin: 0.25rem 0;
+  color: #475569;
+}
+
+.employee-condition-attention-item small {
+  color: #94a3b8;
+}
+
+.employee-condition-attention-item.danger { border-color: #fecaca; background: #fff1f2; }
+.employee-condition-attention-item.warning { border-color: #fed7aa; background: #fff7ed; }
+.employee-condition-attention-item.purple { border-color: #e9d5ff; background: #faf5ff; }
+.employee-condition-attention-item.muted { border-color: #e2e8f0; background: #f8fafc; }
+
+.employee-condition-empty,
+.employee-condition-alert {
+  border: 1px dashed #cbd5e1;
+  border-radius: 18px;
+  padding: 1rem;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.employee-condition-empty.positive {
+  border-color: #bbf7d0;
+  color: #166534;
+  background: #f0fdf4;
+}
+
+.employee-condition-alert.danger {
+  border-style: solid;
+  border-color: #fecaca;
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.employee-condition-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(15, 23, 42, 0.42);
+  padding: 1rem;
+}
+
+.employee-condition-modal {
+  width: min(720px, 100%);
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  border-radius: 28px;
+  background: #ffffff;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.24);
+  padding: 1.2rem;
+}
+
+.employee-condition-modal-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.employee-condition-modal-header button {
+  border: 0;
+  border-radius: 999px;
+  width: 40px;
+  height: 40px;
+  background: #f1f5f9;
+  color: #0f172a;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.employee-condition-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.employee-condition-detail-grid div {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #f8fafc;
+  padding: 0.85rem;
+}
+
+.employee-condition-detail-grid strong {
+  display: block;
+  margin-top: 0.3rem;
+  color: #0f172a;
+}
+
+.employee-condition-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.employee-condition-timeline h3 {
+  margin: 0;
+}
+
+.employee-condition-timeline > div:not(.employee-condition-empty) {
+  border-left: 3px solid #2563eb;
+  border-radius: 12px;
+  padding: 0.55rem 0.75rem;
+  background: #f8fafc;
+  color: #334155;
+}
+
+@media (max-width: 1200px) {
+  .employee-condition-summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .employee-condition-filter {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .employee-condition-grid-two {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .employee-condition-page {
+    padding: 0.75rem;
+  }
+
+  .employee-condition-hero {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .employee-condition-date {
+    min-width: 0;
+    text-align: left;
+  }
+
+  .employee-condition-filter,
+  .employee-condition-summary-grid,
+  .employee-condition-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-condition-filter-wide {
+    grid-column: span 1;
+  }
+
+  .employee-condition-actions,
+  .employee-condition-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .employee-condition-button {
+    width: 100%;
+  }
+
+  .employee-condition-modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .employee-condition-modal {
+    width: 100%;
+    max-height: 88vh;
+    border-radius: 28px 28px 0 0;
+  }
+}
+
+/* Employee condition filter standardization - Tahap 4 */
+.employee-condition-actions.employee-filter-actions {
+  align-self: end;
+}
+
+.employee-condition-button.primary.employee-filter-apply,
+.employee-condition-button.employee-filter-apply {
+  border-color: #0d62a8;
+  background: linear-gradient(135deg, #0d62a8, #1e3a5f);
+  color: #ffffff;
+}
+
+.employee-condition-button.employee-filter-reset {
+  border-color: #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+}
